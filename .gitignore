@@ -3,3 +3,4 @@ analyzer
 *.o
 *.out
 .vscode/
+*.exe
